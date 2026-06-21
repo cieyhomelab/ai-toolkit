@@ -1,0 +1,16 @@
+{
+  "name": "ai-toolkit",
+  "version": "1.0.0",
+  "description": "AI toolkit with skills and rules for Claude Code",
+  "main": "install.js",
+  "scripts": {
+    "install": "node install.js",
+    "uninstall": "node uninstall.js"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [],
+  "author": "cieyhomelab",
+  "license": "ISC"
+}
