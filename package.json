@@ -1,5 +1,5 @@
 {
-  "name": "ai-toolkit",
+  "name": "@cieyhomelab/ai-toolkit",
   "version": "1.0.0",
   "description": "AI toolkit with skills and rules for Claude Code",
   "main": "install.js",
